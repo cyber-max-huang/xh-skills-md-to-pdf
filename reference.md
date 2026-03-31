@@ -1,4 +1,4 @@
-# md2pdf 技能 — 参考与排障
+# xh-md-to-pdf 技能 — 参考与排障
 
 ## 依赖与版本
 
@@ -6,12 +6,12 @@
 |------|------|
 | Node.js | ≥ 18（建议 LTS） |
 | md-to-pdf | 随本仓库 `package.json` 锁定；基于 Puppeteer/Chromium 将 HTML 打印为 PDF |
-| 浏览器 | `scripts/md2pdf.mjs` 会优先使用环境变量 **`PUPPETEER_EXECUTABLE_PATH`** / **`CHROME_PATH`** / **`MD2PDF_CHROME`**；未设置时在 macOS/Windows/Linux 上尝试常见 **Chrome / Edge / Chromium** 路径。若本机已安装 Chrome，通常 **无需** 单独下载 Puppeteer 自带的 Chromium |
+| 浏览器 | `scripts/xh-md-to-pdf.mjs` 会优先使用环境变量 **`PUPPETEER_EXECUTABLE_PATH`** / **`CHROME_PATH`** / **`MD2PDF_CHROME`**；未设置时在 macOS/Windows/Linux 上尝试常见 **Chrome / Edge / Chromium** 路径。若本机已安装 Chrome，通常 **无需** 单独下载 Puppeteer 自带的 Chromium |
 | 样式 | `scripts/default.css`，可通过 `--css` 覆盖 |
 
 ## 图片与相对路径
 
-`md2pdf.mjs` 将 `basedir` 设为 **输入 `.md` 所在目录**，因此 Markdown 中的 `![](./assets/x.png)` 一般能正确解析。若图片缺失，PDF 中会出现裂图或空白，请检查路径与文件是否存在。
+`xh-md-to-pdf.mjs` 将 `basedir` 设为 **输入 `.md` 所在目录**，因此 Markdown 中的 `![](./assets/x.png)` 一般能正确解析。若图片缺失，PDF 中会出现裂图或空白，请检查路径与文件是否存在。
 
 ## 首次运行与 Chromium
 
@@ -42,4 +42,4 @@ pandoc input.md -o output.pdf --pdf-engine=xelatex -V mainfont="PingFang SC"
 
 ## 与 OpenClaw 路径占位符
 
-在 `SKILL.md` 指令中可使用 `{baseDir}` 引用技能根目录（OpenClaw 文档约定）。复制技能到 `skills/md2pdf/` 后，实际执行时将 `{baseDir}` 替换为磁盘上该目录的真实路径。
+在 `SKILL.md` 指令中可使用 `{baseDir}` 引用技能根目录（OpenClaw 文档约定）。复制技能到 `skills/xh-md-to-pdf/` 后，实际执行时将 `{baseDir}` 替换为磁盘上该目录的真实路径。

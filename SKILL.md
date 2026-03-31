@@ -1,11 +1,11 @@
 ---
-name: md2pdf
+name: xh-md-to-pdf
 description: Converts Markdown files to polished, print-ready PDF with headings, code blocks, tables, and CJK-friendly typography. Use when the user asks to export Markdown to PDF, generate a PDF from .md, print documentation, or produce a readable document from Markdown.
 metadata:
-  {"openclaw":{"emoji":"📄","requires":{"anyBins":["node"]},"homepage":"https://www.npmjs.com/package/xh-skills-md2pdf"}}
+  {"openclaw":{"emoji":"📄","requires":{"anyBins":["node"]},"homepage":"https://www.npmjs.com/package/xh-md-to-pdf"}}
 ---
 
-# Markdown 转 PDF（md2pdf）
+# Markdown 转 PDF（xh-md-to-pdf）
 
 ## 目标
 
@@ -29,13 +29,13 @@ metadata:
 在 OpenClaw 中，`{baseDir}` 表示本技能根目录（含 `SKILL.md` 的目录）。
 
 ```bash
-node "{baseDir}/scripts/md2pdf.mjs" "/绝对路径/输入.md" "/绝对路径/输出.pdf"
+node "{baseDir}/scripts/xh-md-to-pdf.mjs" "/绝对路径/输入.md" "/绝对路径/输出.pdf"
 ```
 
 可选：自定义 CSS（覆盖默认排版）。
 
 ```bash
-node "{baseDir}/scripts/md2pdf.mjs" "/path/in.md" "/path/out.pdf" --css "/path/custom.css"
+node "{baseDir}/scripts/xh-md-to-pdf.mjs" "/path/in.md" "/path/out.pdf" --css "/path/custom.css"
 ```
 
 未指定输出路径时，脚本会在与 `.md` **同目录** 生成 **同名 `.pdf`**，并在标准输出打印生成路径。
@@ -45,7 +45,7 @@ node "{baseDir}/scripts/md2pdf.mjs" "/path/in.md" "/path/out.pdf" --css "/path/c
 若已通过 npm 安装本包（见仓库 `README.md`），可直接：
 
 ```bash
-xh-md2pdf "/绝对路径/输入.md" "/绝对路径/输出.pdf"
+xh-md-to-pdf "/绝对路径/输入.md" "/绝对路径/输出.pdf"
 ```
 
 ### 3）仅用 npx、不复制技能目录时（兜底）
@@ -56,7 +56,7 @@ xh-md2pdf "/绝对路径/输入.md" "/绝对路径/输出.pdf"
 
 1. 确认输入 Markdown **路径可读**；图片与相对链接相对于 **该 `.md` 所在目录** 解析。
 2. 与用户确认 **输出 PDF 路径**（或接受默认：同目录同名 `.pdf`）。
-3. 运行 `scripts/md2pdf.mjs`（或 `xh-md2pdf`），检查命令退出码为 0。
+3. 运行 `scripts/xh-md-to-pdf.mjs`（或 `xh-md-to-pdf`），检查命令退出码为 0。
 4. 若失败：阅读终端错误；常见为 Node 版本过低、首次下载 Chromium 失败、或图片路径无法访问（见 [reference.md](reference.md)）。
 5. **不要**在对话中声称已生成文件而未实际执行命令；生成后可用简短说明告知输出路径。
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Markdown → PDF using md-to-pdf + bundled default.css.
- * Usage: node md2pdf.mjs <input.md> [output.pdf] [--css path.css]
+ * Usage: node xh-md-to-pdf.mjs <input.md> [output.pdf] [--css path.css]
  */
 import fsSync from "node:fs";
 import fs from "node:fs/promises";
@@ -76,15 +76,15 @@ function parseArgs(argv) {
 }
 
 function printHelp() {
-  console.log(`xh-md2pdf — Markdown 转 PDF（内置排版样式）
+  console.log(`xh-md-to-pdf — Markdown 转 PDF（内置排版样式）
 
 用法:
-  xh-md2pdf <输入.md> [输出.pdf] [--css 自定义.css]
+  xh-md-to-pdf <输入.md> [输出.pdf] [--css 自定义.css]
 
 示例:
-  xh-md2pdf ./README.md
-  xh-md2pdf ./doc.md ./out/doc.pdf
-  xh-md2pdf ./doc.md ./out.pdf --css ./my-theme.css
+  xh-md-to-pdf ./README.md
+  xh-md-to-pdf ./doc.md ./out/doc.pdf
+  xh-md-to-pdf ./doc.md ./out.pdf --css ./my-theme.css
 
 说明:
   - 未指定输出路径时，在与 .md 同目录生成同名 .pdf

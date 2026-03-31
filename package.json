@@ -1,5 +1,5 @@
 {
-  "name": "xh-skills-md2pdf",
+  "name": "xh-md-to-pdf",
   "version": "1.0.0",
   "description": "OpenClaw / AgentSkills skill: convert Markdown to polished PDF (md-to-pdf + typography CSS).",
   "type": "module",
@@ -26,9 +26,9 @@
     "md-to-pdf": "^5.2.4"
   },
   "bin": {
-    "xh-md2pdf": "./scripts/md2pdf.mjs"
+    "xh-md-to-pdf": "./scripts/xh-md-to-pdf.mjs"
   },
   "scripts": {
-    "md2pdf": "node scripts/md2pdf.mjs"
+    "xh-md-to-pdf": "node scripts/xh-md-to-pdf.mjs"
   }
 }
