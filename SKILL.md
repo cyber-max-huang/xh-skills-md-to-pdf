@@ -69,3 +69,4 @@ xh-md-to-pdf "/绝对路径/输入.md" "/绝对路径/输出.pdf"
 ## 进阶与疑难
 
 更详细的选项、离线 Chromium、Pandoc 替代方案见 [reference.md](reference.md)。
+OpenClaw 技能安装与刷新行为以当前 [Skills CLI 文档](https://docs.openclaw.ai/cli/skills) 为准。

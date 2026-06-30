@@ -36,7 +36,7 @@ xh-md-to-pdf/
 <你的 OpenClaw 工作区>/skills/xh-md-to-pdf/SKILL.md
 ```
 
-重启或刷新会话后，OpenClaw 会按 [Skills 文档](https://docs.openclaw.ai/tools/skills) 加载。
+重启或刷新会话后，OpenClaw 会按 [Skills CLI 文档](https://docs.openclaw.ai/cli/skills) 加载。
 
 ### 方式 B：npm 安装本包后复制或链接
 
@@ -78,7 +78,8 @@ node scripts/xh-md-to-pdf.mjs /path/to/input.md /path/to/output.pdf
 
 ### 方式 D：发布到 ClawHub 后由用户安装
 
-使用 ClawHub CLI（需账号与配置）：
+发布前先确认 `SKILL.md`、`package.json` 与 `scripts/` 均在包内，然后按
+[ClawHub 发布文档](https://docs.openclaw.ai/clawhub/publishing) 执行。示例：
 
 ```bash
 clawhub skill publish ./xh-md-to-pdf --slug xh-md-to-pdf --name "Markdown to PDF" --version 1.0.0 --tags latest
@@ -92,7 +93,7 @@ openclaw skills install xh-md-to-pdf
 clawhub install xh-md-to-pdf
 ```
 
-具体命令以 [ClawHub 文档](https://docs.openclaw.ai/tools/clawhub) 为准。
+具体命令以当前 [ClawHub 发布文档](https://docs.openclaw.ai/clawhub/publishing) 为准。
 
 ## 使用示例
 
