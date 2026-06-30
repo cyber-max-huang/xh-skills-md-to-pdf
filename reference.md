@@ -43,3 +43,5 @@ pandoc input.md -o output.pdf --pdf-engine=xelatex -V mainfont="PingFang SC"
 ## 与 OpenClaw 路径占位符
 
 在 `SKILL.md` 指令中可使用 `{baseDir}` 引用技能根目录（OpenClaw 文档约定）。复制技能到 `skills/xh-md-to-pdf/` 后，实际执行时将 `{baseDir}` 替换为磁盘上该目录的真实路径。
+
+技能安装、刷新与排查以当前 [OpenClaw Skills CLI](https://docs.openclaw.ai/cli/skills) 文档为准；发布到 ClawHub 时以 [ClawHub publishing](https://docs.openclaw.ai/clawhub/publishing) 为准。
